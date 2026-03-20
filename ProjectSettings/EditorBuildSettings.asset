@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Main Menu.unity
+    guid: 425bfab2e6f2d3f45b0a07803c860cde
+  - enabled: 1
+    path: Assets/Scenes/Nivel 1.unity
+    guid: 14e7006bfc73a0e43a8aa9c31617ac56
+  - enabled: 1
+    path: Assets/Scenes/Nivel2.unity
+    guid: e9165acf1787e824c9e727842bd10742
+  - enabled: 1
+    path: Assets/Scenes/nivel3_boss.unity
+    guid: 7e0f9f8902189bd48a36b8a00162a5f6
+  m_configObjects: {}
